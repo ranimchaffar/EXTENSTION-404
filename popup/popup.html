@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureShop Guardian</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="container">
+    <h2>🛡️ SecureShop Guardian</h2>
+    
+    <div id="loading">
+      <p>⏳ Analyse en cours...</p>
+    </div>
+    
+    <div id="result" style="display:none;">
+      <p><strong>Domaine:</strong> <span id="domain"></span></p>
+      
+      <div id="security-level"></div>
+      
+      <div class="score-container">
+        <div class="score-bar">
+          <div id="score-bar"></div>
+        </div>
+        <div id="score-text"></div>
+      </div>
+      
+      <div id="verdict"></div>
+      
+      <div id="risks"></div>
+    </div>
+    
+    <div id="error" style="display:none;">
+      <p id="error-message"></p>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
